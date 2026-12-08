@@ -40,4 +40,4 @@ For detailed instructions, refer to the `README.txt` file included in the zip ar
 
 ## License
 This project is released under the MIT License. See the `LICENSE` file in the repository for full terms.
-                                                   
+                                                    
